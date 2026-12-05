@@ -1324,4 +1324,4 @@ function handle_mark_notification_read(): void {
     }
 
     respond(true, 'Notifications marked as read.');
-}
+}g
