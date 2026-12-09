@@ -1,10 +1,10 @@
-# 🎮 Esports Platform
+#  Esports Platform
 
 Réseau social et plateforme de recrutement dédiés à l'esport. Trois profils d'utilisateurs, **joueur**, **coach** et **manager**, y publient du contenu, présentent leurs statistiques et leur parcours, échangent par messages privés, et mettent en relation joueurs et équipes grâce à des offres de recrutement.
 
 L'application est une **Single Page Application** en JavaScript pur (sans framework), reliée à une **API PHP** et à une base de données **SQL**.
 
-## ✨ Fonctionnalités
+##  Fonctionnalités
 
 ### Comptes et rôles
 - Inscription et connexion avec un rôle : `PLAYER`, `COACH` ou `MANAGER`
@@ -43,7 +43,7 @@ L'application est une **Single Page Application** en JavaScript pur (sans framew
 ### Modération
 - Signalement d'un utilisateur avec un motif et des détails
 
-## 🛠️ Technologies
+##  Technologies
 
 | Domaine | Outils |
 |---|---|
@@ -53,7 +53,7 @@ L'application est une **Single Page Application** en JavaScript pur (sans framew
 | Conteneurisation | Docker |
 | Déploiement | Render (`render.yaml`) |
 
-## 🗂️ Structure du projet
+##  Structure du projet
 
 ```
 ├── index.html            # Page unique de l'application
@@ -70,13 +70,13 @@ L'application est une **Single Page Application** en JavaScript pur (sans framew
         └── banners/      # Bannières de profil
 ```
 
-## 🔌 Fonctionnement de l'API
+##  Fonctionnement de l'API
 Toutes les requêtes du frontend vont vers `api.php?action=...` :
 - `GET` pour lire les données (`get_feed`, `get_profile`, `get_offers`, `get_conversations`...)
 - `POST` en JSON pour les actions (`login`, `register`, `create_offer`, `send_message`...)
 - `POST` en `multipart/form-data` pour les envois de fichiers (`create_post`, `upload_avatar`, `upload_clip`)
 
-## 🚀 Installation
+##  Installation
 
 ### Prérequis
 - Git
@@ -104,23 +104,23 @@ Ouvrez ensuite `http://localhost:8080`. Adaptez le port à celui défini dans le
    ```
 4. Ouvrir `http://localhost:8000`.
 
-## ☁️ Déploiement
+##  Déploiement
 Le fichier `render.yaml` décrit le déploiement sur [Render](https://render.com). Les identifiants de base de données se configurent dans les variables d'environnement de Render.
 
-## 📸 Aperçu
+##  Aperçu
 <!-- Ajoutez vos captures dans un dossier docs/ puis décommentez : -->
 <!-- ![Fil d'actualité](docs/feed.png) -->
 <!-- ![Profil](docs/profil.png) -->
 <!-- ![Recrutement](docs/recrutement.png) -->
 
-## 👥 Équipe
+##  Équipe
 
 | Membre | Rôle |
 |---|---|
 | Omar Ayadi | Frontend |
 | Ghassen Krimi | Frontend |
-| Yomna Hlaili | Backend  |
+| Yomna Hlaili | Backend + Frontend |
 | Maram Othmani | Backend + Database |
 
-## 📄 Licence
+##  Licence
 Projet réalisé dans un cadre pédagogique.
